@@ -20,9 +20,9 @@ int main()
 				break;
 		}
 		else if (array[mid] < key)
-				first = mid + 1; //consider the higher half of the array
+				first = mid + 1; 
 		else
-				last = mid - 1; //consider the lower half of the array
+				last = mid - 1; 
 	}
 	if (first > last)
 		printf("\n Not found!% d is not present in the list.", key);
