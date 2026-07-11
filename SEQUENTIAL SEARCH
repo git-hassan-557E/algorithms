@@ -1,26 +1,36 @@
 #include <stdio.h>
+
 int main()
-{ //declaration part-------------
-	int c, n, key, array[100];
-	//input step--------------------
-	printf("Enter number of elements: ");
-	scanf_s("%d", &n);
-	printf("Enter %d integers: ", n);
-	for (c = 0; c < n; c++)
-		scanf_s("%d", &array[c]);
-	printf("Enter value to find: ");
-	scanf_s("%d", &key);
-	//calculation step----------------
-	for (c = 0; c < n; c++)
-	{
-		if (array[c] == key)
-		{
-			printf("%d found at position %d.\n", key, c);
-			break;
-		}
-	}
-	//output step---------------------
-	if (c == n)
-		printf("Not found! %d is not present in the list.\n", key);
-	return 0;
+{
+    int c, n, key, array[100];
+
+    printf("Enter number of elements (max 100): ");
+    scanf_s("%d", &n);
+
+    if (n <= 0 || n > 100)
+    {
+        printf("Invalid number of elements.\n");
+        return 1;
+    }
+
+    printf("Enter %d integers: ", n);
+    for (c = 0; c < n; c++)
+        scanf_s("%d", &array[c]);
+
+    printf("Enter value to find: ");
+    scanf_s("%d", &key);
+
+    for (c = 0; c < n; c++)
+    {
+        if (array[c] == key)
+        {
+            printf("%d found at position %d.\n", key, c + 1);
+            break;
+        }
+    }
+
+    if (c == n)
+        printf("Not found! %d is not present in the list.\n", key);
+
+    return 0;
 }
