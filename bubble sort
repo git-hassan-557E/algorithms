@@ -1,15 +1,16 @@
 void bubbleSort(int arr[], int size)
 {
-	for (int trial = 0; trial < size - 1; trial++)
-	{
-		for (int j = 0; j < size - 1 - trial; j++)
-			if (arr[j] > arr[j + 1])
-				/* compare the two neighbors */
-			{
-				/* swap arr[j] and arr[j+1]*/
-				int temp = arr[ j +1];
-				arr[ j +1] = arr[ j ];
-				arr[ j ] = temp;
-				}
-				}
-				}
+    for (int trial = 0; trial < size - 1; trial++)
+    {
+        for (int j = 0; j < size - 1 - trial; j++)
+        {
+            if (arr[j] > arr[j + 1])
+            {
+                /* swap arr[j] and arr[j+1] */
+                int temp = arr[j + 1];
+                arr[j + 1] = arr[j];
+                arr[j] = temp;
+            }
+        }
+    }
+}
